@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Journey</title>
+        <style>
+            body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #000000;
+            }
+
+            #photo {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            cursor: pointer;
+            user-select: none;
+            display: block;
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <img id="photo" src="story/intro3d.png" alt="Img1">
+        <script>
+            const images = ["story/intro3d.png","story/castle2.jpg","story/castle3.jpg","story/stair2.jpg","story/castle8t.jpg", "story/castle5.jpg","story/castle4.jpg","story/castle6.jpg", "story/castle10.jpg", "story/castle9r.jpg", "story/dragon1.jpg","story/intro3d2.png"];
+            const photo = document.getElementById("photo");
+            let index = 0;
+
+            // Preload so each click swaps instantly
+            images.forEach(src => { new Image().src = src; });
+
+            photo.addEventListener("click", () => {
+            index = (index + 1) % images.length; 
+            photo.src = images[index];
+            photo.alt = `Gallery image ${index + 1}`;
+            });
+        </script>
+    </body>
+
+</html>
