@@ -132,7 +132,7 @@ body {
     flex-direction: column;
    }
 
-   #lines,#glasses,#what,#explain {
+   #lines,#glasses,#what,#explain,#move {
 
     position: static;
 
