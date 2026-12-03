@@ -123,60 +123,22 @@ body {
 
 
 @media (max-width: 600px) {
-    /* body {
-        margin: 0;
-        padding: 16px;
-    }
+   .eyes {
+    display:none;
+   }
 
-    .centered {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        width: 100%;
-    }
+   .centered {
+    display: flex;
+    flex-direction: column;
+   }
 
-    .centered a {
-        display: flex;
-        justify-content: center;
-        width: 100%;
-    }
+   #lines,#glasses,#what,#explain {
 
-    .move,
-    #lines,
-    #glasses,
-    #what,
-    #explain {
-      position:static;
-        width: 100%;
-        max-width: 280px;
-        height: auto;
-        margin: 0;
-    }
+    position: static;
 
-    .move:hover {
-        transform: none;
-        rotate: 0deg;
-    } */
-    
-    .eyes {
-        /* position: static;
-        display: flex;
-        justify-content: center;
-        gap: 12px;
-        margin-top: 16px; */
-        opacity: 0;
-    }
+   }
 
-    /* .eye {
-        width: 70px;
-        height: 70px;
-    }
 
-    .pupil {
-        width: 28px;
-        height: 28px;
-    } */
 }
 
 /* https://www.w3schools.com/cssref/func_clamp.php */
